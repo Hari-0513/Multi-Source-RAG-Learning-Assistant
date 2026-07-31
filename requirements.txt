@@ -1,0 +1,8 @@
+streamlit
+langchain
+langchain-community
+chromadb
+openai==0.28
+pypdf
+youtube-transcript-api
+tiktoken
