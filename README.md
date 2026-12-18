@@ -122,6 +122,6 @@ ai-media-learning-assistant/
 
 ## 📌 Conclusion
 
-This project demonstrates how Generative AI can be used to build intelligent systems that understand and analyze multiple media sources. By combining LLMs with vector databases and retrieval techniques, the system provides accurate and context-aware responses, improving learning efficiency.
+This project demonstrates how Generative AI can be used to build intelligent systems that understand and analyze multiple media sources. By combining LLMs with vector databases and retrieval techniques, the system provides accurate and context-aware responses, improving learning efficiency. 
 
 ---
